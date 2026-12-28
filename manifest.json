@@ -1,0 +1,11 @@
+{
+  "appId": "id.alfatih.app",
+  "versionName": "1.0.0",
+  "versionCode": 1,
+  "mandatory": false,
+  "apkUrl": "",
+  "sha256": "",
+  "changelog": [
+    "Rilis awal AL-FATIH"
+  ]
+}
